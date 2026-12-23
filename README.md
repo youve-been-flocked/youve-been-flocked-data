@@ -28,4 +28,4 @@ Files over 1.9 GB come in parts; put them together in order. Files ending in `.g
 Mend it on OpenStreetMap: a point tagged `man_made=surveillance` and `surveillance:type=ALPR`. It is
 in the next Sunday's list. The map is never complete, so no camera in the list does not mean no camera.
 
-The data is under the ODbL. The script is © You've Been Flocked, all rights reserved.
+The data is under the ODbL. The script is © You've Been Flocked!, all rights reserved.

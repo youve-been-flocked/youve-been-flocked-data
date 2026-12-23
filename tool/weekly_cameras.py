@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# © You've Been Flocked, all rights reserved.
+# © You've Been Flocked!, all rights reserved.
 """Asks the public Overpass service once for every mapped plate reader in the United States and
 writes the camera list. When the answer fails, or holds over 5 % fewer cameras than the last list,
 it stops with exit code 3 and the old list stays.

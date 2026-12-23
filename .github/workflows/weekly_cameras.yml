@@ -27,9 +27,23 @@ jobs:
           echo "new=$([ $code = 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
           [ $code = 0 ] || [ $code = 3 ]
       - name: Publish it
+        id: publish
         if: steps.list.outputs.new == 'yes'
         run: |
           day=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['data_date'])")
           count=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['cameras'])")
           gh release view "cameras-$day" >/dev/null 2>&1 && gh release delete "cameras-$day" --yes --cleanup-tag
           gh release create "cameras-$day" out/cameras_info.json out/cameras.sqlite.gz out/cameras.json.gz --latest --title "Cameras of $day" --notes "$count mapped plate readers in the United States. © OpenStreetMap contributors, ODbL 1.0."
+      # GitHub stops scheduled jobs of a public repository after 60 days without activity
+      - name: Leave a dated line
+        if: ${{ !cancelled() && steps.list.outcome != 'skipped' }}
+        env:
+          FOLDER: ${{ steps.publish.outcome == 'success' && 'out' || 'last' }}
+        run: |
+          count=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['cameras'])" "$FOLDER/cameras_info.json")
+          echo "$(TZ=America/New_York date '+%Y-%m-%d %H:%M:%S %Z'), $count cameras" > last_check.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add last_check.txt
+          git commit -m "$(cat last_check.txt)"
+          git push

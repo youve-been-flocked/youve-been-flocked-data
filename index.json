@@ -1,7 +1,84 @@
 {
  "version": 1,
- "number": 5,
+ "number": 6,
  "states": [
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 599,
+   "download_bytes": 95045954,
+   "phone_bytes": 208591683,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 172462080,
+     "sha256": "d4dfcddf656639493db990a7f2a53cfbf3ec1fd43c22a635b23de9a3c7974de9",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/DE.tiles.tar.gz",
+       "bytes": 63700041,
+       "sha256": "0d8e63b0ecb2a75b05e1169ef0279e7edae01c2b4adf5c70ea51d27fee4b6c95"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 8298496,
+     "sha256": "9a905f237abb2b522973ab92098f17012b4684e9de89875e911ce909e6b25d6a",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/DE.places.sqlite.gz",
+       "bytes": 3503749,
+       "sha256": "b427082ef40c9ba42e90efa1c331c9611869acd871e5a293bfe0e8532868b199"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 27827716,
+     "sha256": "af8118f1865bd8bd310f51d9582591f3897b9501b4bec3b7e97b2e2d83ec2f2d",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/DE.map.pmtiles",
+       "bytes": 27827716,
+       "sha256": "af8118f1865bd8bd310f51d9582591f3897b9501b4bec3b7e97b2e2d83ec2f2d"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 99408,
+     "sha256": "baf28f8c1972789fdce0969f5b177387b883458065dc340e17492deedebf5d42",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/DE.cameras.json.gz",
+       "bytes": 13054,
+       "sha256": "599df23c936136ef33bfbeedca33f0305407684584618878828fdf60711f5798"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 3391,
+     "sha256": "c5b58640efdb1762c1e2cf27661486ffb241c3924fb42852b6756fbc368e869c",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/DE.pack.json.gz",
+       "bytes": 1394,
+       "sha256": "f553c782b01786b6f227b14f7c5c6dc8c57b017b4b0ea86db69c8e324242914b"
+      }
+     ]
+    }
+   ]
+  },
   {
    "code": "NJ",
    "name": "New Jersey",

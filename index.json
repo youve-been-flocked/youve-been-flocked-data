@@ -1,7 +1,84 @@
 {
  "version": 1,
- "number": 3,
+ "number": 4,
  "states": [
+  {
+   "code": "NY",
+   "name": "New York",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 4994,
+   "download_bytes": 911652993,
+   "phone_bytes": 1734034432,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 1101742080,
+     "sha256": "3060624d6f8dd89793d4bbbc7464995ea46bf284639428ffaa4bf28893e16004",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NY.tiles.tar.gz",
+       "bytes": 401954165,
+       "sha256": "0a3c79ca9cb7ded12237533aba5b6a7b763907c428a8236143c943f33764a6fd"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 222150656,
+     "sha256": "5c91f6cae142c46d581ca311307c6c53f6d9be47ed76f27583487c6f8208a50b",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NY.places.sqlite.gz",
+       "bytes": 99440854,
+       "sha256": "036305da8cf06c34168976ad5f5d723266ae191fcd44852395583c36de3a968e"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 410122084,
+     "sha256": "ea7e266b814564a49e0f33a060fc1cf01a58ca0905e0113cef72d8b3d41631df",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NY.map.pmtiles",
+       "bytes": 410122084,
+       "sha256": "ea7e266b814564a49e0f33a060fc1cf01a58ca0905e0113cef72d8b3d41631df"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 963333,
+     "sha256": "af2b4e9ea44698d15f064c1ebabdc00f3b1d18c8d15828882e790aff14c5f648",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NY.cameras.json.gz",
+       "bytes": 129110,
+       "sha256": "b2f50cf85f660a0c66c224fbafbad64870f622d02c48e1cade8868b7dfcd9148"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 19612,
+     "sha256": "3df61282183b9b4f4a90f01d1a77a198491988219ba12b8735c5b759142dcb2e",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NY.pack.json.gz",
+       "bytes": 6780,
+       "sha256": "c2b2ef66574377ef837323fffa543f0e429e49a6a614efa59c48bc7d1787b74e"
+      }
+     ]
+    }
+   ]
+  },
   {
    "code": "OH",
    "name": "Ohio",

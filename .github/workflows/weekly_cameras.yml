@@ -1,0 +1,35 @@
+name: Weekly cameras
+on:
+  schedule:
+    - cron: '17 9 * * 0'   # Sundays 04:17 Eastern time in winter, 05:17 in summer
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly-cameras
+jobs:
+  cameras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Read the last list's count
+        run: |
+          mkdir out last
+          gh release download --pattern cameras_info.json --dir last || true
+      - name: Ask OpenStreetMap once and make the list
+        id: list
+        run: |
+          set +e
+          python3 tool/weekly_cameras.py "$([ -f last/cameras_info.json ] && echo last/cameras_info.json || echo -)" out
+          code=$?
+          echo "new=$([ $code = 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+          [ $code = 0 ] || [ $code = 3 ]
+      - name: Publish it
+        if: steps.list.outputs.new == 'yes'
+        run: |
+          day=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['data_date'])")
+          count=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['cameras'])")
+          gh release view "cameras-$day" >/dev/null 2>&1 && gh release delete "cameras-$day" --yes --cleanup-tag
+          gh release create "cameras-$day" out/cameras_info.json out/cameras.sqlite.gz out/cameras.json.gz --latest --title "Cameras of $day" --notes "$count mapped plate readers in the United States. © OpenStreetMap contributors, ODbL 1.0."

@@ -1,7 +1,84 @@
 {
  "version": 1,
- "number": 13,
+ "number": 14,
  "states": [
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 13,
+   "download_bytes": 328004106,
+   "phone_bytes": 410031612,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 58316800,
+     "sha256": "1307c2dcd3841d02134fc5b491967cfd05ca57e96716143db8363bedd36c66fa",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AK.tiles.tar.gz",
+       "bytes": 22970290,
+       "sha256": "6d249c69eef410f856df96e61af235910d559e3e8c21dfd89ec4a7b5f41548f5"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 7421952,
+     "sha256": "e1f1be2a1289b050f74c546e81d577ce4b4b1aadf6e18ddea2e08a167381375d",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AK.places.sqlite.gz",
+       "bytes": 3269285,
+       "sha256": "31b9aeeece34aeb53bd05d821117bc4717ced71e88963ec45491a1bdacb0e9d0"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 344169399,
+     "sha256": "a81bc746bfbb5d114738b0c6056305ae24d6bb52b6dac73784e9b21931f3897c",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AK.map.pmtiles.gz",
+       "bytes": 301719945,
+       "sha256": "bde65ddff434ac58e04fdb9983013b9a53f92c4f49bc882a2cc0e3dbe0d3a28f"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 2321,
+     "sha256": "6d66118be154d243349696323eaff2b68db47a7700efc05605266506aa6329a7",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AK.cameras.json.gz",
+       "bytes": 450,
+       "sha256": "057709b7cc72ee8183fa34459a0a2b115b593ea11bac8c866576eb1fb7ba39e0"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 123461,
+     "sha256": "cdf3eea2f6d7d2752d45f29968a978cd4bec8f0cbee8aff98ed8839ea534a0e4",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AK.pack.json.gz",
+       "bytes": 44136,
+       "sha256": "75d82ea0e13f53a7899c3292c3ac3c49a29243fa6298bcb2d30e9844d52f45a8"
+      }
+     ]
+    }
+   ]
+  },
   {
    "code": "DE",
    "name": "Delaware",

@@ -1,7 +1,84 @@
 {
  "version": 1,
- "number": 2,
+ "number": 3,
  "states": [
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 7104,
+   "download_bytes": 741084662,
+   "phone_bytes": 1419658561,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 979200000,
+     "sha256": "a631b446cb5099fbc5151ceb60b5da61d90d036fcff68546e92813b86d04334c",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/OH.tiles.tar.gz",
+       "bytes": 348424201,
+       "sha256": "c85ab8613774ca5d9ff02c9990cd5b2a434a7c91f6fb163563d0f1d352082210"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 83140608,
+     "sha256": "b212e6d3f1a093578969bfcf34e772e831a0e7cb2429789345849dfdd8a0ebc1",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/OH.places.sqlite.gz",
+       "bytes": 35199326,
+       "sha256": "ebaf0eb60430e4d7e49fd23cc7a0d4b4f4eec8d515843c0ba57bf1e91500c9e4"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 357300052,
+     "sha256": "5b88b23586b0f5bf43fefb03159dee4fde857cac6465af0a0b50f79ce7b97f8b",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/OH.map.pmtiles",
+       "bytes": 357300052,
+       "sha256": "5b88b23586b0f5bf43fefb03159dee4fde857cac6465af0a0b50f79ce7b97f8b"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 1170596,
+     "sha256": "90435b7ae1b30e56aaa1971767f4713e8d922d16cd7d57be70601eafe0bb6d6a",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/OH.cameras.json.gz",
+       "bytes": 154833,
+       "sha256": "e0bbfe45b4fd0a441110a7b099f8348db898ece6f536858e172dddaf93c051a8"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 17901,
+     "sha256": "22d43bba618c119a011264779c1e4e34a202c87f9d9f9ee162533860957bf165",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/OH.pack.json.gz",
+       "bytes": 6250,
+       "sha256": "9c0bfa4aeeddc388b1474163e8b4e5e1444894057114d52473ac5238883d6a73"
+      }
+     ]
+    }
+   ]
+  },
   {
    "code": "PA",
    "name": "Pennsylvania",

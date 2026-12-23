@@ -9,7 +9,7 @@ concurrency: weekly-cameras
 jobs:
   cameras:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 80
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -18,7 +18,7 @@ jobs:
         run: |
           mkdir out last
           gh release download --pattern cameras_info.json --dir last || true
-      - name: Ask OpenStreetMap once and make the list
+      - name: Ask OpenStreetMap, up to three times, and make the list
         id: list
         run: |
           set +e

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 # © You've Been Flocked!, all rights reserved.
-"""Asks the public Overpass service once for every mapped plate reader in the United States and
-writes the camera list. When the answer fails, or holds over 5 % fewer cameras than the last list,
-it stops with exit code 3 and the old list stays.
+"""Asks the public Overpass service for every mapped plate reader in the United States and writes the
+camera list. When the answer fails it asks again after 10 minutes, three times in all. When no answer
+comes, or it holds over 5 % fewer cameras than the last list, it stops with exit code 3 and the old
+list stays.
 Usage: weekly_cameras.py <the last cameras_info.json, or -> <out folder>"""
-import datetime, gzip, hashlib, json, math, pathlib, sqlite3, sys, urllib.parse, urllib.request
+import datetime, gzip, hashlib, json, math, pathlib, sqlite3, sys, time, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 EASTERN = ZoneInfo('America/New_York')
+TRIES, APART = 3, 600  # seconds
 QUESTION = '''[out:json][timeout:600][maxsize:1073741824];
 area["ISO3166-1"="US"]["admin_level"="2"]->.us;
 node["surveillance:type"~"^alpr$",i](area.us);
@@ -70,17 +72,28 @@ def database(cameras, path):
     return path.read_bytes()
 
 
-def main():
-    last, out = sys.argv[1], pathlib.Path(sys.argv[2])
+def ask():
+    """The whole answer, or the end of this run after the last try."""
     request = urllib.request.Request('https://overpass-api.de/api/interpreter', urllib.parse.urlencode({'data': QUESTION}).encode(),
                                      {'User-Agent': 'youve-been-flocked-data, weekly camera list'})
-    try:
-        with urllib.request.urlopen(request, timeout=900) as reply:
-            answer = json.load(reply)
-    except Exception as e:
-        stop(f'the question failed: {e}')
-    if answer.get('remark'):
-        stop(answer['remark'])
+    for n in range(1, TRIES + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=900) as reply:
+                answer = json.load(reply)
+            why = answer.get('remark') or ('' if answer.get('elements') else 'an empty answer')
+        except Exception as e:
+            why = f'the question failed: {e}'
+        if not why:
+            return answer
+        print(f'try {n} of {TRIES}: {why}', flush=True)
+        if n < TRIES:
+            time.sleep(APART)
+    stop(why)
+
+
+def main():
+    last, out = sys.argv[1], pathlib.Path(sys.argv[2])
+    answer = ask()
     cameras = sorted((camera(p) for p in answer['elements']), key=lambda c: c['id'])
     before = 0 if last == '-' else json.loads(pathlib.Path(last).read_text())['cameras']
     print(len(cameras), 'cameras now,', before, 'in the last list')

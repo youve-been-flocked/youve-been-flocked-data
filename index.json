@@ -1,7 +1,84 @@
 {
  "version": 1,
- "number": 23,
+ "number": 24,
  "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 3190,
+   "download_bytes": 374066462,
+   "phone_bytes": 669828285,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 439234560,
+     "sha256": "5146e4d03ef82cf9389bb6731c66facfb93915d2b6cecf03198858876d099c9b",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AL.tiles.tar.gz",
+       "bytes": 168455004,
+       "sha256": "933776ef09e79e9b7ccaa0b760f3f213daa42ab4cef3f4056f26d0ed524338a6"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 42188800,
+     "sha256": "ddf3a547ffa9c3131d1cf305a37b84ae74bd27509a34e48c5ecdf605e980e7ac",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AL.places.sqlite.gz",
+       "bytes": 17152604,
+       "sha256": "eb8a52e75a523307c25f6a121b17f4a49755d633ad4c33351e4405919297ba16"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 188385722,
+     "sha256": "a51d8d3abd95ad7efdf4061d8f7659379b5e4c8d003750905394e7330f2ef927",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AL.map.pmtiles",
+       "bytes": 188385722,
+       "sha256": "a51d8d3abd95ad7efdf4061d8f7659379b5e4c8d003750905394e7330f2ef927"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 506992,
+     "sha256": "540ad165a074ec6cd55e0c147ab9739652c837dac251f712163c518dc43ab85a",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AL.cameras.json.gz",
+       "bytes": 66721,
+       "sha256": "265694ff8db4733a14ba909917cbe8ad7da3fd9742af0126c9315c60e66ffca7"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 19203,
+     "sha256": "d630422261f652111a37e00a1112e271de03a79f394661e9e13e0e69648521ea",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/AL.pack.json.gz",
+       "bytes": 6411,
+       "sha256": "fc07658885785bfffa7fbdf231644623091811a06f466ba8e0b0c8c5a4eadaa9"
+      }
+     ]
+    }
+   ]
+  },
   {
    "code": "AK",
    "name": "Alaska",

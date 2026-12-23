@@ -1,6 +1,6 @@
 {
  "version": 1,
- "number": 44,
+ "number": 45,
  "states": [
   {
    "code": "AL",
@@ -3231,6 +3231,83 @@
        "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/VT.pack.json.gz",
        "bytes": 7669,
        "sha256": "f9b4c0d496daa39b7bd2c718a82430ebf133bf370b74e94368055cfe61c026f1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 2304,
+   "download_bytes": 622382574,
+   "phone_bytes": 1091782338,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 663050240,
+     "sha256": "6a5d0203ea3faf03c3b127466d4c45fa4ab18945a17006208b5d9118baea4bc6",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/WA.tiles.tar.gz",
+       "bytes": 246614297,
+       "sha256": "98c39282e9b94946d8063095efddb0fe12f936a9a8cc70d7e884d886a51a3721"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 91340800,
+     "sha256": "f36453d62adbbed75e28226fb24631210fc85560a05b8bc86c5a8e4f539a3045",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/WA.places.sqlite.gz",
+       "bytes": 38332380,
+       "sha256": "bf401dcc2ac91d81f5ed9ccb31b5c2bb2a44fee3abfebca6bf55b16a2a02fbfb"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 337380640,
+     "sha256": "99945a0fe8653a2e8a02e81f7df65b16112da86150116393d38dabb63b92bbe5",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/WA.map.pmtiles",
+       "bytes": 337380640,
+       "sha256": "99945a0fe8653a2e8a02e81f7df65b16112da86150116393d38dabb63b92bbe5"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 386316,
+     "sha256": "9a960dbd0401d0c5e02cb27c2c5918817456fcbc659d53310fd80e17ab486420",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/WA.cameras.json.gz",
+       "bytes": 51444,
+       "sha256": "6bc97390cc3eecbebc3f4ef410e060a67abd1158e3a883a337df306a7f5bd26e"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 10658,
+     "sha256": "a14aeb71654053f25305d937c477f6b9e291cb48a2321e56a6abf307206ff644",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/WA.pack.json.gz",
+       "bytes": 3813,
+       "sha256": "2bff8e141f08c72b3be1fe01a2d3d098916a2627f2327abd0bb0e7ca98f0c7c4"
       }
      ]
     }

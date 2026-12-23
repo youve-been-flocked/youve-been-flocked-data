@@ -1,7 +1,84 @@
 {
  "version": 1,
- "number": 4,
+ "number": 5,
  "states": [
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 2616,
+   "download_bytes": 462929150,
+   "phone_bytes": 989865945,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 770631680,
+     "sha256": "acd132de263724017c2c2d0741a074f5e955386d88df1da752e39179f5333c10",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NJ.tiles.tar.gz",
+       "bytes": 274284082,
+       "sha256": "5a82ffa3ee4f5ffc5431507c2d357a477b7c003517b5af8e99964de6b6335c5b"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 52776960,
+     "sha256": "2e20b5b457eaf743d4f824b0b19607a4e2718fc4c4ae72bbbb2085b64e974110",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NJ.places.sqlite.gz",
+       "bytes": 22138726,
+       "sha256": "f584132a8843f6ae05c75e438e43bbd7f9449e054276d56e67727aaeac5c4ae1"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 166445211,
+     "sha256": "380d257908f90e519861dc13c02faa45efcf286a37e26f641a4b30741b761704",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NJ.map.pmtiles",
+       "bytes": 166445211,
+       "sha256": "380d257908f90e519861dc13c02faa45efcf286a37e26f641a4b30741b761704"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 408034,
+     "sha256": "64781ff7c63521ebc2f5943a13858773e7f369000010d8b999a9c3277b47d946",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NJ.cameras.json.gz",
+       "bytes": 56804,
+       "sha256": "e7102903dc6314f38702b40d3728420b9ed9504e018a026ea3699112b616b2e1"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 12094,
+     "sha256": "60d06eeb9053e30191659a57651d593d84bac52b4dbd258de64fb47f9a32221e",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/NJ.pack.json.gz",
+       "bytes": 4327,
+       "sha256": "8f40815cf34fe6e01936a13bd2e775ecac8b3a8be9759bc82d256e165fd98ecc"
+      }
+     ]
+    }
+   ]
+  },
   {
    "code": "NY",
    "name": "New York",

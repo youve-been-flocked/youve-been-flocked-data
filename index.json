@@ -1,6 +1,6 @@
 {
  "version": 1,
- "number": 28,
+ "number": 29,
  "states": [
   {
    "code": "AL",
@@ -1999,6 +1999,83 @@
        "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/PA.pack.json.gz",
        "bytes": 4561,
        "sha256": "f19e5fb204736d7af4899b34faf665b5ce485dae1cfcab9299e9813c5a8508cc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 335,
+   "download_bytes": 106018055,
+   "phone_bytes": 202470168,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 146739200,
+     "sha256": "3b7f957c3f515c23fbe02d1527eb7634e614b2eb959b86036c7f476b77182746",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/RI.tiles.tar.gz",
+       "bytes": 54921067,
+       "sha256": "677980bd093987942ee97dd8bb8582e406f84a6b947b0199865fe19f9da3cbc8"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 8077312,
+     "sha256": "1b915e225b3cd223655e55621adfa27eaed6cabbee54b5c692feaba23e3d1b21",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/RI.places.sqlite.gz",
+       "bytes": 3437478,
+       "sha256": "333358faa1a440801bb889ab2601013055c7f6b567022fdabaaef09645246d82"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 47649622,
+     "sha256": "0a07e2b65c94485ab7c9716710f068d4e10de3dd719a25437cbe5ae4513b40e3",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/RI.map.pmtiles",
+       "bytes": 47649622,
+       "sha256": "0a07e2b65c94485ab7c9716710f068d4e10de3dd719a25437cbe5ae4513b40e3"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 55991,
+     "sha256": "8f3a534ad380dcc0220c69a78249b048561d3a0263ebdd2632c42a5ecf4e61e7",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/RI.cameras.json.gz",
+       "bytes": 8275,
+       "sha256": "d05681d435524c878adb385758ce23dc7849a6e773623def958f505bd2ca1150"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 4034,
+     "sha256": "65d90d225165de86cd09970e0a85a3c95dac69fc745a1c771bfd8218085d0caa",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/RI.pack.json.gz",
+       "bytes": 1613,
+       "sha256": "e463db51db96945b00a0d4b713f4de4b6778a553f98eb761a31ed1ec0d1cfa83"
       }
      ]
     }

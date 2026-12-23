@@ -1,5 +1,83 @@
 {
  "version": 1,
- "number": 1,
- "states": []
+ "number": 2,
+ "states": [
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "data_date": "2026-12-21",
+   "roads": "us-2026-12-21",
+   "release": "data-2026-12-21",
+   "cameras": 4254,
+   "download_bytes": 825969381,
+   "phone_bytes": 1602763869,
+   "files": [
+    {
+     "name": "tiles.tar",
+     "bytes": 1134919680,
+     "sha256": "1afa295c606651a82735f8920d185a42362935a1c83a409ec0559e6970df5ee6",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/PA.tiles.tar.gz",
+       "bytes": 423730310,
+       "sha256": "ceb09b6e6934fe5c9670bce90ab6038f0a44a4444e7745736c0ee056c9d2d112"
+      }
+     ]
+    },
+    {
+     "name": "places.sqlite",
+     "bytes": 114155520,
+     "sha256": "65b4791ba1568a8a9d852caaf7d6c1f1d6e8a2c48594b283bcc7eb169bb55059",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/PA.places.sqlite.gz",
+       "bytes": 48468018,
+       "sha256": "5cae0513308af99038c419bb86fa215b34d08df9f5464eef811be67b0e3ebf0e"
+      }
+     ]
+    },
+    {
+     "name": "map.pmtiles",
+     "bytes": 353675580,
+     "sha256": "c9cb5767013789835261474e0a3555604b2603975fb5d582a2980eaebecabbb1",
+     "gzip": false,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/PA.map.pmtiles",
+       "bytes": 353675580,
+       "sha256": "c9cb5767013789835261474e0a3555604b2603975fb5d582a2980eaebecabbb1"
+      }
+     ]
+    },
+    {
+     "name": "cameras.json",
+     "bytes": 691919,
+     "sha256": "121a4473a6cacae33ed461b806e2874b4bcc931ea88152d95f436b27bbd03a7b",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/PA.cameras.json.gz",
+       "bytes": 90912,
+       "sha256": "02c9f7e0148f26913f6d4c80268a6093f48c3f0906a3ddb444bfc05e4a9b61b9"
+      }
+     ]
+    },
+    {
+     "name": "pack.json",
+     "bytes": 13089,
+     "sha256": "3da7e814698f6c776ca37d0286c26bacf8732fad5d15cd65b6baa425413bd79c",
+     "gzip": true,
+     "parts": [
+      {
+       "url": "https://github.com/youve-been-flocked/youve-been-flocked-data/releases/download/data-2026-12-21/PA.pack.json.gz",
+       "bytes": 4561,
+       "sha256": "f19e5fb204736d7af4899b34faf665b5ce485dae1cfcab9299e9813c5a8508cc"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

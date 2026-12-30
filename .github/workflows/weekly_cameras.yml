@@ -32,8 +32,9 @@ jobs:
         run: |
           day=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['data_date'])")
           count=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['cameras'])")
+          places=$(python3 -c "import json;print(json.load(open('out/cameras_info.json'))['area'])")
           gh release view "cameras-$day" >/dev/null 2>&1 && gh release delete "cameras-$day" --yes --cleanup-tag
-          gh release create "cameras-$day" out/cameras_info.json out/cameras.sqlite.gz out/cameras.json.gz --latest --title "Cameras of $day" --notes "$count mapped plate readers in the United States. © OpenStreetMap contributors, ODbL 1.0."
+          gh release create "cameras-$day" out/cameras_info.json out/cameras.sqlite.gz out/cameras.json.gz --latest --title "Cameras of $day" --notes "$count mapped plate readers. Places: $places. © OpenStreetMap contributors, ODbL 1.0."
       # GitHub stops scheduled jobs of a public repository after 60 days without activity
       - name: Leave a dated line
         if: ${{ !cancelled() && steps.list.outcome != 'skipped' }}

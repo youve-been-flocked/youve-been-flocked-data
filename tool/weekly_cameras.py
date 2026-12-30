@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # © You've Been Flocked!, all rights reserved.
-"""Asks the public Overpass service for every mapped plate reader in the United States and writes the
-camera list. When the answer fails it asks again after 10 minutes, three times in all. When no answer
+"""Asks the public Overpass service for every mapped plate reader in the United States and on Bonaire
+(PLACES) and writes the camera list. When the answer fails it asks again after 10 minutes, three times in all. When no answer
 comes, or it holds over 5 % fewer cameras than the last list, it stops with exit code 3 and the old
 list stays.
 Usage: weekly_cameras.py <the last cameras_info.json, or -> <out folder>"""
@@ -10,10 +10,15 @@ from zoneinfo import ZoneInfo
 
 EASTERN = ZoneInfo('America/New_York')
 TRIES, APART = 3, 600  # seconds
-QUESTION = '''[out:json][timeout:600][maxsize:1073741824];
-area["ISO3166-1"="US"]["admin_level"="2"]->.us;
-node["surveillance:type"~"^alpr$",i](area.us);
-out meta;'''
+# each place on the list: its name, then where it is, as an area's tags or as a box south,west,north,east
+PLACES = [
+    ('United States', '["ISO3166-1"="US"]["admin_level"="2"]'),
+    ('Bonaire', '11.98,-68.47,12.34,-68.17'),
+]
+READERS = 'node["surveillance:type"~"^alpr$",i]'
+AREAS = ''.join(f'area{where}->.p{n};' for n, (_, where) in enumerate(PLACES) if where.startswith('['))
+EACH = ''.join(f'{READERS}({f"area.p{n}" if where.startswith("[") else where});' for n, (_, where) in enumerate(PLACES))
+QUESTION = f'[out:json][timeout:600][maxsize:1073741824];{AREAS}({EACH});out meta;'
 
 # each line: the name in the list, then the map's tags it is taken from, the first that is filled in
 FIELDS = [line.split() for line in '''
@@ -105,7 +110,7 @@ def main():
     raw = database(cameras, out / 'cameras.sqlite')
     (out / 'cameras.sqlite.gz').write_bytes(gzip.compress(raw, 9, mtime=0))
     (out / 'cameras_info.json').write_text(json.dumps({
-        'area': 'United States', 'data_date': taken.strftime('%Y-%m-%d'), 'data_time_eastern': taken.strftime('%Y-%m-%d %H:%M:%S %Z'), 'source': 'OpenStreetMap',
+        'area': ', '.join(name for name, _ in PLACES), 'data_date': taken.strftime('%Y-%m-%d'), 'data_time_eastern': taken.strftime('%Y-%m-%d %H:%M:%S %Z'), 'source': 'OpenStreetMap',
         'licence': 'ODbL 1.0, © OpenStreetMap contributors', 'cameras': len(cameras), 'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest()}, ensure_ascii=False))
 
 

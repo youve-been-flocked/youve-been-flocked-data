@@ -10,7 +10,7 @@ and keep what you make from it under the same licence.
 
 ## What is here
 - **Releases named `data-<date>`**: for each state its roads, map, places and cameras, on the date of the map. The source is Geofabrik's extract of the United States; Puerto Rico and the Virgin Islands are not in it.
-- **Releases named `cameras-<date>`**: every mapped plate reader in the United States, made anew every Sunday. When the map service
+- **Releases named `cameras-<date>`**: every mapped plate reader in the United States and on Bonaire, made anew every Sunday. When the map service
   does not answer it is asked again after 10 minutes, three times in all.
 - **Releases named `search-<date>`**: for each state its house numbers, `<state>.addresses.sqlite.gz`, so that an address can be
   found without the internet. This is not made from OpenStreetMap: it is made from what the U.S. Census Bureau (TIGER/Line 2026,
